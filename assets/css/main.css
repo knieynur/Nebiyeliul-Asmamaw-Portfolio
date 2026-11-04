@@ -722,6 +722,32 @@ section,
   background-color: var(--accent-color);
 }
 
+.skills-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.skills-list li {
+  color: var(--heading-color);
+  font-weight: 600;
+  font-family: var(--heading-font);
+  padding: 12px 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+  display: flex;
+  align-items: center;
+}
+
+.skills-list li:last-child {
+  border-bottom: none;
+}
+
+.skills-list li i {
+  color: var(--accent-color);
+  font-size: 20px;
+  margin-right: 10px;
+}
+
 /*--------------------------------------------------------------
 # Resume Section
 --------------------------------------------------------------*/
