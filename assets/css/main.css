@@ -912,6 +912,38 @@ section,
   line-height: 0;
 }
 
+.portfolio .portfolio-content .portfolio-info .portfolio-actions {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 4;
+  display: flex;
+  gap: 8px;
+  transform: translate(-50%, -50%);
+}
+
+.portfolio .portfolio-content .portfolio-info .portfolio-actions a {
+  position: static;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.75);
+  color: #fff;
+  font-size: 13px;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.portfolio .portfolio-content .portfolio-info .portfolio-actions a:hover {
+  background: var(--accent-color);
+  border-color: var(--accent-color);
+  color: #fff;
+}
+
 .portfolio .portfolio-content:hover .portfolio-info {
   opacity: 1;
 }
